@@ -29,5 +29,5 @@ Como prueba adicional puedes intentar pruebas el manejo de errores. Por ejemplo,
 Estas pruebas manuales garantizan que todas las funcionalidades del sistema funcionen correctamente. Si alguna funcionalidad no responde como se espera, revisa que tu servidor y base de datos estén bien conectados y si es necesario revisa el código en si (que realmente no debería tener fallos). 
 
 ## ¿Cómo implementar la solución en producción en un ambiente local o en la nube como Heroku?
-**Por algunos asuntos ajenos al desarrollador, no se pudo continuar con el programa desde IntelliJ. Para que el programa funcione es necesario utilizar la IDE Eclipse y que el puerto sea el 8080. Todos los pasos antes mencionados se tiene que seguir en Eclipse.**
+**Una vez que se tiene el código en Eclipse, solo es necesario conectar la IDE con Tomcat y verificar servidor utilizara el puerto 8080.**
 
