@@ -1,0 +1,20 @@
+## ¿Cómo instalar el ambiente de desarrollo?
+
+Para instalar el ambiente de desarrollo necesitas todo lo que se solicita en la wiki de "Requerimientos".
+
+
+
+## ¿Cómo ejecutar pruebas manualmente?
+
+* Primero debes asegurarte de que el servidor (Tomcat) y la base de datos (mySQL) estén bien configurados y en funcionamientos. Dentro de Eclipse, inicia el servidor haciendo clic derecho sobre el proyecto y seleccionando la opción Run as > Run on Server. Esto te dará un error 404 pero no te asustes, es normal.
+Para entrar al sistema ingresa la URL http://localhost:8080/InventarioMussas1/login.jsp o directamente dale clic derecho a el JSP de login.jsp. Introduce las credenciales (por pedido del cliente solo existen unas), que son Cami18 como usuario y 011003 como contraseña, y haz clic en el botón "Iniciar Sesión". Esto te llevará al menú principal del sistema.
+En el menú podrás ver 3 opciones, primero selecciona la opción "Registrar Producto" para probar el registro de productos. Para registrar un producto tienes que añadir el nombre del producto, la cantidad y la marca del producto, recuerda llenar todos los espacios correctamente. Después haz clic en el botón "Registrar" y debería salir una pantalla que dice que el producto se registró con éxito.
+Posteriormente, selecciona la opción "Consultar Productos" desde el menú principal para probar la consulta de productos y verificar que nuestro producto recién registrado aparece en la lista. 
+En esta pantalla, verifica que la tabla muestre correctamente todos los productos registrados, incluyendo el nombre, la cantidad, la marca y el ID del producto (este último no será importante para la tercera opción del menú). Si los datos coinciden con los productos que registraste, Todo está trabajando en orden.
+Para probar la eliminación de productos, selecciona la opción "Eliminar Producto" en el menú principal. Ingresa el ID del producto que deseas eliminar (el ID lo puedes consultar desde la opción de "Consultar Producto"), y haz clic en el botón "Eliminar". 
+Después, vuelve a la pantalla de "Consultar Productos" para confirmar que el producto ya no aparece en la tabla.
+Como prueba adicional puedes intentar pruebas el manejo de errores. Por ejemplo, intenta registrar un producto dejando algunos campos vacíos y verifica que el sistema muestre mensajes de error apropiados. 
+Estas pruebas manuales garantizan que todas las funcionalidades del sistema funcionen correctamente. Si alguna funcionalidad no responde como se espera, revisa que tu servidor y base de datos estén bien conectados y si es necesario revisa el código en si (que realmente no debería tener fallos). 
+
+## ¿Cómo implementar la solución en producción en un ambiente local o en la nube como Heroku?
+
