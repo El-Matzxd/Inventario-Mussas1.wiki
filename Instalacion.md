@@ -1,8 +1,20 @@
 ## ¿Cómo instalar el ambiente de desarrollo?
 
-Para instalar el ambiente de desarrollo necesitas todo lo que se solicita en la wiki de "Requerimientos".
+**Para instalar el ambiente de desarrollo necesitas todo lo que se solicita en la wiki de "Requerimientos".**
 
+**-IDE Eclipse**
 
+**-Se puede utilizar Java SE Development Kit (JDK) 17 o superior**
+
+**-Apache Tomcat 9.0.89**
+
+**-MySQL 8.0.40**
+
+**-MySQL Workbench 8.0.40**
+
+**-mysql-connector-j-8.0.33.jar**
+
+**Para poder modificar la aplicación necesitas instalar y configurar cada uno de los componentes, una vez que todod esté listo puedes empezar a trabajar en el proyecto, recuerda que el package es "mus" en vez de lo que se muestra en Github. No olvides el connector de MySQL**
 
 ## ¿Cómo ejecutar pruebas manualmente?
 
@@ -17,4 +29,5 @@ Como prueba adicional puedes intentar pruebas el manejo de errores. Por ejemplo,
 Estas pruebas manuales garantizan que todas las funcionalidades del sistema funcionen correctamente. Si alguna funcionalidad no responde como se espera, revisa que tu servidor y base de datos estén bien conectados y si es necesario revisa el código en si (que realmente no debería tener fallos). 
 
 ## ¿Cómo implementar la solución en producción en un ambiente local o en la nube como Heroku?
+**Por algunos asuntos ajenos al desarrollador, no se pudo continuar con el programa desde IntelliJ. Para que el programa funcione es necesario utilizar la IDE Eclipse y que el puerto sea el 8080. Todos los pasos antes mencionados se tiene que seguir en Eclipse.**
 
