@@ -33,7 +33,7 @@
 
 **Los datos desplegados en la tabla serán el ID, nombre, cantidad y marca del producto.**
 
-## Elimanar Producto
+## Eliminar Producto
 
 **Si hace clic en esta opción desde el menú, encontrara un formulario de solo una pregunta que le pide el ID del producto que se va a eliminar.**
 
