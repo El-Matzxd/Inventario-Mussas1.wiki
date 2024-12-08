@@ -6,7 +6,7 @@
 
 **-Se puede utilizar Java SE Development Kit (JDK) 17 o superior**
 
-**-Apache Tomcat 9.0.89**
+**-Apache Tomcat 9.0.89 (Puerto 8080)**
 
 **-MySQL 8.0.40**
 
@@ -14,7 +14,7 @@
 
 **-mysql-connector-j-8.0.33.jar**
 
-**Para poder modificar la aplicación necesitas instalar y configurar cada uno de los componentes, una vez que todod esté listo puedes empezar a trabajar en el proyecto, recuerda que el package es "mus" en vez de lo que se muestra en Github. No olvides el connector de MySQL**
+**Para poder modificar la aplicación necesitas instalar y configurar cada uno de los componentes, una vez que todod esté listo puedes empezar a trabajar en el proyecto, recuerda que el package es "mus" en vez de lo que se muestra en Github. No olvides el connector de MySQL.**
 
 ## ¿Cómo ejecutar pruebas manualmente?
 
