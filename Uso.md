@@ -45,4 +45,4 @@
 
 ## Sección de referencia para usuario administrador.
 
-**No hay usuarios administradores por el momento. **
+**No hay usuarios administradores por el momento.**
