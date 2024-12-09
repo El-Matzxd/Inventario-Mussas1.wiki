@@ -1,6 +1,8 @@
 ## Servidores de aplicación, web, bases de datos, etc.
 
-*Para nuestro sistema es necesario contar con la IDE de Eclipse (para web development), el servidor Apache Tomcat 9.0.89 y la base de datos MySQL 8.0.40 junto con el workbench de esta ultima*
+*Para nuestro sistema es necesario contar con la IDE de Eclipse (para web development), el servidor Apache Tomcat 9.0.89 y la base de datos MySQL 8.0.40 junto con el workbench de esta ultima.*
+
+**Por favor pida el archivo WAR al desarrollador para poder trabajar en el!**
 
 ## Paquetes adicionales.
 
