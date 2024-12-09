@@ -43,6 +43,8 @@
 
 > **Nota:** Este sistema es fácil de usar, pero si tienes dudas, por favor contacta a tu superior o al desarrollador.
 
+> **Nota:** Para regresar a la pestaña anterior, haz clic en la flecha para atrás que se encuentra a un lado del icono de recargar la página.
+
 ## Sección de referencia para usuario administrador.
 
 **No hay usuarios administradores por el momento.**
